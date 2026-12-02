@@ -723,6 +723,34 @@
       "days": "weekdays",
       "url": "https://www.chabadpennwynne.org/",
       "verification": "tentative_weekday_pattern_friday_unconfirmed"
+    },
+    {
+      "id": "cpw-mm-2026-12-02",
+      "name": "Chabad of Penn Wynne (confirm time and quorum)",
+      "area": "Philadelphia",
+      "type": "Mincha/Maariv",
+      "time": "16:20",
+      "date": "2026-12-02",
+      "days": "daily",
+      "url": "https://www.chabadpennwynne.org/",
+      "published": true,
+      "directory": true,
+      "verification": "user_report_weekly_time_tentative",
+      "lastVerified": null
+    },
+    {
+      "id": "cpw-mm-2026-12-03",
+      "name": "Chabad of Penn Wynne (confirm time and quorum)",
+      "area": "Philadelphia",
+      "type": "Mincha/Maariv",
+      "time": "16:20",
+      "date": "2026-12-03",
+      "days": "daily",
+      "url": "https://www.chabadpennwynne.org/",
+      "published": true,
+      "directory": true,
+      "verification": "user_report_weekly_time_tentative",
+      "lastVerified": null
     }
   ]
 }
