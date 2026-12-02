@@ -303,7 +303,7 @@
     {
       "id": "cpw-sun",
       "name": "Chabad of Penn Wynne (confirm quorum)",
-      "area": "Penn Wynne",
+      "area": "Philadelphia",
       "type": "Shacharis",
       "time": "07:45",
       "days": "sunday",
@@ -710,6 +710,19 @@
       "directory": true,
       "verification": "unconfirmed_directory",
       "lastVerified": "2026-11-26"
+    },
+    {
+      "area": "Philadelphia",
+      "type": "Shacharis",
+      "published": true,
+      "directory": true,
+      "lastVerified": null,
+      "id": "cpw-weekday",
+      "name": "Chabad of Penn Wynne (confirm time and quorum)",
+      "time": "06:45",
+      "days": "weekdays",
+      "url": "https://www.chabadpennwynne.org/",
+      "verification": "tentative_weekday_pattern_friday_unconfirmed"
     }
   ]
 }
