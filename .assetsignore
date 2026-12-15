@@ -1,0 +1,8 @@
+.git/
+.github/
+worker.js
+wrangler.jsonc
+wrangler.toml
+*.py
+.env*
+.dev.vars*
